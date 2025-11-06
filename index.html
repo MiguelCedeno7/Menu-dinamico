@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Dinámico con Submenús</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Menú dinámico con opciones editables</h1>
+  
+  <!-- Contenedor del menú -->
+  <nav id="menu"></nav>
+
+  <!-- Formulario para agregar opciones -->
+  <section id="formulario">
+    <h2>Agregar nueva opción al menú</h2>
+    <form id="addMenuForm">
+      <input type="number" id="id" placeholder="ID único" required />
+      <input type="text" id="nombre" placeholder="Nombre del ítem" required />
+      <input type="text" id="enlace" placeholder="Enlace (ej: /ruta)" required />
+      <input type="text" id="icono" placeholder="Emoji o icono opcional (ej: 🆕)" />
+      <select id="parentId">
+        <option value="">-- Sin submenú (nivel principal) --</option>
+      </select>
+      <button type="submit">Agregar</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

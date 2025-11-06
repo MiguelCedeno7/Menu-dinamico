@@ -1,0 +1,39 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "enlace": "/inicio",
+      "icono": ""
+    },
+    {
+      "id": 2,
+      "nombre": "Productos",
+      "icono": "",
+      "submenu": [
+        {
+          "id": 21,
+          "nombre": "Electrónica",
+          "enlace": "/productos/electronica"
+        },
+        {
+          "id": 22,
+          "nombre": "Ropa",
+          "enlace": "/productos/ropa"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Servicios",
+      "enlace": "/servicios",
+      "icono": ""
+    },
+    {
+      "id": 4,
+      "nombre": "Contacto",
+      "enlace": "/contacto",
+      "icono": ""
+    }
+  ]
+}
